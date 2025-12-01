@@ -1,0 +1,25 @@
+# Requirements for UIT-VSFC Text Classification Project
+# Bài thực hành 1: Phân lớp văn bản sử dụng Pre-trained Word Embedding
+
+# Core ML/DL Libraries
+tensorflow>=2.10.0
+keras>=2.10.0
+numpy>=1.21.0
+
+# Data Processing
+pandas>=1.3.0
+
+# Vietnamese NLP
+pyvi>=0.1.1
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Machine Learning Metrics
+scikit-learn>=1.0.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
